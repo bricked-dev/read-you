@@ -98,4 +98,9 @@ out/
 ### VS Code ###
 .vscode/
 
+### Nix ###
+/result
+/result-*
+/.direnv/
+
 signature
